@@ -1,0 +1,31 @@
+:root{--orange:#E8590C;--orange-d:#B8430A;--navy:#1F2A44;--cream:#FFF7EC;--sky:#9BD8F2;--line:#EDE6DA;--sub:#5A6378}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",system-ui,sans-serif;color:var(--navy);background:var(--cream);line-height:1.8;font-size:16px}
+header{background:linear-gradient(180deg,var(--sky) 0%,#CBEAF7 55%,var(--cream) 100%);padding:14px 18px 22px;text-align:center}
+.lang{display:flex;justify-content:flex-end;max-width:760px;margin:0 auto}
+.lang a{font-size:14px;font-weight:700;color:var(--navy);text-decoration:none;background:#fff;border-radius:999px;padding:4px 14px;box-shadow:0 1px 3px rgba(31,42,68,.15)}
+.logo{display:block;width:min(240px,64vw);height:auto;margin:6px auto 0}
+.logo.sm{width:min(150px,40vw)}
+.tag{margin:6px 0 0;font-weight:800;font-size:17px}
+main{max-width:760px;margin:0 auto;padding:4px 16px 32px}
+section{background:#fff;border-radius:16px;padding:18px 20px;margin:14px 0;border:1px solid var(--line);box-shadow:0 1px 2px rgba(31,42,68,.05)}
+h1{font-size:23px;margin:4px 0 0;line-height:1.4}
+.date{margin:2px 0 0;font-size:14px;color:var(--sub)}
+h2{font-size:18px;margin:0 0 8px;padding-left:11px;border-left:5px solid var(--orange);line-height:1.5}
+p{margin:6px 0}
+ul,ol{padding-left:1.4em;margin:6px 0}
+li{margin:2px 0}
+a{color:var(--orange-d);word-break:break-all}
+details{border-top:1px solid var(--line);padding:11px 0}
+details:first-of-type{border-top:0;padding-top:2px}
+summary{font-weight:700;cursor:pointer;list-style:none;position:relative;padding-right:30px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:-2px;color:var(--orange);font-size:22px;font-weight:700}
+details[open] summary::after{content:"\2212"}
+details p{margin:6px 0 0}
+.mail{display:inline-block;margin:8px 0 4px;padding:10px 20px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;word-break:normal}
+.small{font-size:14px;color:var(--sub)}
+footer{text-align:center;font-size:14px;color:var(--sub);padding:6px 16px 32px}
+footer nav a{color:var(--navy);margin:0 9px;font-weight:700;text-decoration:none;word-break:normal}
+footer p{margin:10px 0 0}
